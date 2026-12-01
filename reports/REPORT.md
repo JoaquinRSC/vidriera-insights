@@ -1,6 +1,6 @@
-# Vidriera Insights — 23/11/2026
+# Vidriera Insights — 01/12/2026
 
-Análisis de **1,751 autos usados activos** (USD) de **20 automotoras** uruguayas,
+Análisis de **1,734 autos usados activos** (USD) de **20 automotoras** uruguayas,
 a partir de los datos públicos de [Vidriera](https://vidriera-uy.vercel.app).
 
 ## 1. Marcas con más stock
@@ -8,18 +8,18 @@ a partir de los datos públicos de [Vidriera](https://vidriera-uy.vercel.app).
 
 | brand         |   listings |   median_price |   median_year |   median_km |
 |:--------------|-----------:|---------------:|--------------:|------------:|
-| Chevrolet     |        440 |          13495 |          2020 |       74670 |
-| Renault       |        162 |          10545 |          2019 |       94915 |
-| Nissan        |        130 |          14490 |          2018 |       92784 |
-| Volkswagen    |        126 |          12990 |          2018 |       95169 |
-| Fiat          |        113 |           9990 |          2018 |      106584 |
-| Hyundai       |        106 |          14890 |          2021 |       95000 |
-| Peugeot       |        101 |          11800 |          2017 |       98000 |
-| Suzuki        |         71 |          10490 |          2019 |       84840 |
-| Citroën       |         69 |          11900 |          2020 |       83570 |
-| Ford          |         63 |          11590 |          2017 |      114000 |
-| Gwm           |         32 |          13240 |          2019 |       92053 |
-| Mercedes-Benz |         30 |          23950 |          2013 |      133000 |
+| Chevrolet     |        446 |          13490 |          2020 |       72484 |
+| Renault       |        169 |          10490 |          2019 |       94915 |
+| Nissan        |        124 |          13900 |          2018 |       94426 |
+| Volkswagen    |        119 |          12900 |          2018 |      114000 |
+| Fiat          |        107 |           9900 |          2018 |      110290 |
+| Hyundai       |        102 |          14995 |          2020 |       97670 |
+| Peugeot       |         95 |          11900 |          2017 |       96648 |
+| Citroën       |         69 |          11990 |          2020 |       79514 |
+| Suzuki        |         69 |          10590 |          2019 |       85033 |
+| Ford          |         61 |          11590 |          2017 |      119886 |
+| Gwm           |         32 |          12740 |          2019 |       94672 |
+| Mercedes-Benz |         31 |          24000 |          2013 |      132500 |
 
 ## 2. Depreciación
 
@@ -33,22 +33,22 @@ autos de verdad, ver las tablas por modelo.
 
 |   age |   listings |   median_price |   value_kept_pct |
 |------:|-----------:|---------------:|-----------------:|
-|     0 |         24 |          21950 |            107.2 |
-|     1 |         75 |          18990 |             92.8 |
-|     2 |        131 |          17500 |             85.5 |
-|     3 |        151 |          16500 |             80.6 |
-|     4 |        144 |          15345 |             75   |
-|     5 |        101 |          16390 |             80.1 |
-|     6 |        120 |          13945 |             68.1 |
-|     7 |        114 |          12490 |             61   |
-|     8 |        175 |          11900 |             58.1 |
-|     9 |         96 |          11240 |             54.9 |
-|    10 |         72 |          10945 |             53.5 |
-|    11 |         82 |           9900 |             48.4 |
-|    12 |         82 |          10140 |             49.5 |
-|    13 |         74 |           9990 |             48.8 |
-|    14 |         66 |           9600 |             46.9 |
-|    15 |         56 |           8900 |             43.5 |
+|     0 |         27 |          22990 |            109.5 |
+|     1 |         72 |          18990 |             90.5 |
+|     2 |        129 |          16900 |             80.5 |
+|     3 |        150 |          16495 |             78.6 |
+|     4 |        144 |          15495 |             73.8 |
+|     5 |        103 |          15990 |             76.2 |
+|     6 |        120 |          13900 |             66.2 |
+|     7 |        118 |          12490 |             59.5 |
+|     8 |        169 |          11900 |             56.7 |
+|     9 |         93 |          11490 |             54.7 |
+|    10 |         68 |          10990 |             52.4 |
+|    11 |         82 |           9945 |             47.4 |
+|    12 |         73 |           9990 |             47.6 |
+|    13 |         70 |          10500 |             50   |
+|    14 |         61 |           9890 |             47.1 |
+|    15 |         60 |           9195 |             43.8 |
 
 ### Por modelo, separando edad y kilometraje
 Dos regresiones log-lineales por modelo (autos de hasta 12 años, modelos con ≥20 publicaciones):
@@ -65,24 +65,24 @@ Un valor bajo significa que el modelo **retiene mejor su valor**. Muestras chica
 
 | brand      | model    |   listings |   median_price |   yearly_loss_pct |   loss_per_10k_km_pct |   total_yearly_loss_pct |
 |:-----------|:---------|-----------:|---------------:|------------------:|----------------------:|------------------------:|
-| Citroën    | C3       |         32 |          12850 |               0.6 |                   3.4 |                     3.3 |
-| Hyundai    | Hb20     |         34 |          13990 |               0.7 |                   3.1 |                     3.6 |
-| Renault    | Kwid     |         28 |           9990 |               2.2 |                  -0.1 |                     2   |
-| Chevrolet  | Prisma   |         29 |          10900 |               2.8 |                   1.1 |                     3.8 |
-| Chevrolet  | Onix     |        147 |          13990 |               2.9 |                   2.1 |                     4.5 |
-| Chevrolet  | Joy      |         53 |          11990 |               3.7 |                   1.4 |                     4.7 |
-| Nissan     | Kicks    |         24 |          18445 |               3.8 |                   3.4 |                     5.7 |
-| Peugeot    | 208      |         32 |          12900 |               4.1 |                   1.5 |                     4.7 |
-| Peugeot    | 2008     |         23 |          13890 |               5.3 |                   0.3 |                     5.5 |
-| Nissan     | Versa    |         28 |          13700 |               5.3 |                   0.9 |                     5.7 |
-| Chevrolet  | Tracker  |         43 |          17900 |               5.7 |                   1.3 |                     6.8 |
-| Ford       | Ecosport |         21 |          12900 |             nan   |                 nan   |                     2.5 |
-| Renault    | Logan    |         20 |           9745 |             nan   |                 nan   |                     2.6 |
-| Fiat       | Uno      |         21 |           8990 |             nan   |                 nan   |                     3   |
-| Renault    | Sandero  |         21 |           9890 |             nan   |                 nan   |                     3   |
-| Volkswagen | Gol      |         20 |          12990 |             nan   |                 nan   |                     3.8 |
-| Fiat       | Strada   |         21 |          15990 |             nan   |                 nan   |                     4.2 |
-| Suzuki     | Celerio  |         20 |          10490 |             nan   |                 nan   |                     5.2 |
+| Citroën    | C3       |         30 |          12850 |               0.7 |                   3.7 |                     3.2 |
+| Hyundai    | Hb20     |         27 |          14390 |               1.6 |                   3   |                     4.5 |
+| Renault    | Kwid     |         31 |           9990 |               2   |                   0.2 |                     2   |
+| Chevrolet  | Onix     |        160 |          13990 |               2.1 |                   2.2 |                     3.9 |
+| Chevrolet  | Prisma   |         27 |          10990 |               2.5 |                   1.2 |                     3.7 |
+| Nissan     | Kicks    |         21 |          17990 |               3.1 |                   3.4 |                     4.8 |
+| Chevrolet  | Joy      |         53 |          11590 |               3.7 |                   1.3 |                     4.6 |
+| Peugeot    | 208      |         29 |          13390 |               4.2 |                   1.2 |                     4.6 |
+| Chevrolet  | Tracker  |         40 |          18390 |               5.5 |                   1.2 |                     6.5 |
+| Peugeot    | 2008     |         21 |          13890 |               6.2 |                  -0.6 |                     5.7 |
+| Nissan     | Versa    |         26 |          13350 |               6.9 |                   0.1 |                     6.5 |
+| Renault    | Logan    |         22 |           9900 |             nan   |                 nan   |                     2.3 |
+| Renault    | Sandero  |         22 |           9895 |             nan   |                 nan   |                     2.9 |
+| Ford       | Ecosport |         22 |          12245 |             nan   |                 nan   |                     3.4 |
+| Volkswagen | Gol      |         22 |          12750 |             nan   |                 nan   |                     4.1 |
+| Fiat       | Strada   |         20 |          15995 |             nan   |                 nan   |                     5.3 |
+| Suzuki     | Celerio  |         20 |          10540 |             nan   |                 nan   |                     5.4 |
+| Renault    | Oroch    |         22 |          15050 |             nan   |                 nan   |                     6   |
 
 ### Desde 0 km
 Valor que conserva un usado frente a **lo que costaba 0 km el mismo modelo en su año**. Un Onix 2021 se
@@ -121,59 +121,67 @@ precios publicados de usados (no de venta).
 
 | brand     | model   |   used_listings | years_covered   |   median_used_age |   kept_1y_pct |   kept_3y_pct |   kept_5y_pct |   kept_3y_vs_base_pct |
 |:----------|:--------|----------------:|:----------------|------------------:|--------------:|--------------:|--------------:|----------------------:|
-| Suzuki    | Alto    |              13 | 2019–2023       |                 5 |         nan   |          83.3 |          82.8 |                  94   |
-| Fiat      | Strada  |              16 | 2020–2026       |                 2 |          85.3 |          81.9 |          78.7 |                  98.3 |
-| Suzuki    | Celerio |              13 | 2019–2024       |                 6 |          76.3 |          78.2 |          80   |                  84.7 |
-| Renault   | Oroch   |              13 | 2019–2026       |                 5 |          84.8 |          75.1 |          66.6 |                  83.4 |
-| Chevrolet | Onix    |             126 | 2019–2025       |                 4 |          69.4 |          71.5 |          73.7 |                  86.2 |
-| Chevrolet | Tracker |              30 | 2019–2026       |                 4 |          71.5 |          68.1 |          64.8 |                  74.9 |
-| Nissan    | Kicks   |              23 | 2019–2025       |                 3 |          74.9 |          66.7 |          59.4 |                  71.9 |
-| Chevrolet | Cruze   |              11 | 2019–2023       |                 3 |         nan   |          66.6 |          60   |                  66.6 |
-| Hyundai   | Hb20    |              33 | 2019–2026       |                 3 |          67.7 |          66.1 |          64.5 |                  92.6 |
-| Chevrolet | S10     |              11 | 2021–2026       |                 1 |          67.3 |          65.6 |          64   |                  80   |
-| Renault   | Sandero |              12 | 2019–2023       |                 5 |         nan   |          65.2 |          65.5 |                  67.7 |
-| Peugeot   | 208     |              21 | 2019–2025       |                 3 |          69.6 |          60.4 |          52.4 |                  72.5 |
-| Citroën   | C3      |              24 | 2020–2026       |                 2 |          76.2 |          59.2 |          46   |                  67.3 |
-| Peugeot   | 2008    |              13 | 2019–2024       |                 4 |          60.3 |          51.8 |          44.5 |                  70.9 |
+| Suzuki    | Alto    |              11 | 2019–2023       |               5   |         nan   |          84.1 |          83.3 |                  94.9 |
+| Fiat      | Strada  |              15 | 2020–2026       |               3   |          89.2 |          83.2 |          77.6 |                  96.2 |
+| Suzuki    | Celerio |              13 | 2019–2026       |               6   |          79.2 |          79.8 |          80.3 |                  86.5 |
+| Renault   | Oroch   |              16 | 2019–2026       |               4.5 |          82.2 |          74.3 |          67.3 |                  82.5 |
+| Chevrolet | Onix    |             141 | 2019–2025       |               3   |          67.4 |          70.1 |          72.9 |                  84.5 |
+| Renault   | Kwid    |              25 | 2019–2026       |               5   |          68.2 |          70   |          71.7 |                  75.8 |
+| Hyundai   | Hb20    |              26 | 2019–2026       |               4   |          72   |          68.3 |          64.9 |                  93.8 |
+| Chevrolet | Tracker |              29 | 2019–2026       |               4   |          71.2 |          67.4 |          63.9 |                  74.1 |
+| Nissan    | Versa   |              16 | 2019–2025       |               4   |          67.1 |          67.2 |          67.3 |                  78.4 |
+| Chevrolet | Cruze   |              11 | 2019–2023       |               3   |         nan   |          65.6 |          59.8 |                  65.6 |
+| Renault   | Sandero |              13 | 2019–2023       |               5   |         nan   |          64.7 |          65.3 |                  66.9 |
+| Nissan    | Kicks   |              20 | 2019–2025       |               4   |          69.6 |          63.7 |          58.4 |                  68.8 |
+| Chevrolet | S10     |              10 | 2021–2026       |               1   |          64.6 |          63   |          61.5 |                  76.8 |
+| Peugeot   | 208     |              20 | 2019–2025       |               3   |          70.1 |          61.3 |          53.6 |                  72.4 |
+| Citroën   | C3      |              22 | 2020–2025       |               2   |          83.1 |          60.2 |          43.5 |                  68.4 |
+| Peugeot   | 2008    |              12 | 2019–2024       |               4   |          64.4 |          53.6 |          44.6 |                  73.4 |
 
 
 ## 3. Kilometraje
-A igual marca, modelo y año, cada **10.000 km extra** cambian el precio en **USD -162**.
+A igual marca, modelo y año, cada **10.000 km extra** cambian el precio en **USD -169**.
 
 ## 4. Combustible y caja
 El combustible se completa desde el título cuando el aviso no lo indica (por ejemplo "EV", "Híbrido",
 "Seagull"), porque cerca de un cuarto de los avisos no lo cargan.
 
-| fuel    |   listings |   median_price |   median_age |
-|:--------|-----------:|---------------:|-------------:|
-| Híbrido |         24 |          39395 |          2.5 |
-| Diésel  |         67 |          28890 |          7   |
-| Nafta   |        926 |          12900 |          7   |
+| fuel      |   listings |   median_price |   median_age |
+|:----------|-----------:|---------------:|-------------:|
+| Híbrido   |         27 |          38900 |          3   |
+| Diésel    |         64 |          28695 |          8   |
+| Eléctrico |         12 |          25440 |          1.5 |
+| Nafta     |        901 |          12900 |          7   |
 
 | transmission   |   listings |   median_price |   median_age |
 |:---------------|-----------:|---------------:|-------------:|
-| Automática     |        226 |          18250 |            6 |
-| Manual         |        375 |          10900 |            8 |
+| Automática     |        222 |          18945 |            6 |
+| Manual         |        357 |          10900 |            8 |
 
 ### Eléctricos e híbridos
 | fuel      |   listings |   share_pct |   median_price |   median_year | top_brands                                          |
 |:----------|-----------:|------------:|---------------:|--------------:|:----------------------------------------------------|
-| Eléctrico |          7 |        0.4  |          24890 |        2024   | Byd (3), Volvo (1), Dongfeng (1), Volkswagen (1)    |
-| Híbrido   |         24 |        1.37 |          39395 |        2023.5 | Hyundai (7), Bmw (3), Mercedes-Benz (3), Suzuki (2) |
+| Eléctrico |         12 |        0.69 |          25440 |        2024.5 | Byd (5), Volvo (1), Dongfeng (1), Volkswagen (1)    |
+| Híbrido   |         27 |        1.56 |          38900 |        2023   | Hyundai (9), Bmw (3), Mercedes-Benz (3), Suzuki (2) |
 
 Los eléctricos usados son casi todos de **2024–2026**: el mercado de eléctricos de segunda mano en Uruguay
 recién empieza. Con tan pocos autos no tiene sentido estimar su depreciación todavía; la sección 8 sigue
 cómo crece su participación semana a semana.
 
-| brand      | model   |   year |   mileage_km |   price | source_name    |
-|:-----------|:--------|-------:|-------------:|--------:|:---------------|
-| Byd        | Seagull |   2024 |        95000 |   17690 | Amaya Motors   |
-| Byd        | E2      |   2025 |        16000 |   21490 | Amaya Motors   |
-| Byd        | E2      |   2024 |        27440 |   22990 | Motorlider     |
-| Dongfeng   | Mage    |   2026 |          nan |   24890 | Usados Fidocar |
-| Lynk & Co  | Lynk    |   2026 |        11882 |   33900 | Grupo Fiancar  |
-| Volkswagen | Id. 4   |   2024 |         2800 |   44900 | Renato Conti   |
-| Volvo      | C40     |   2022 |        35500 |   52990 | Amaya Motors   |
+| brand      | model   |   year |   mileage_km |   price | source_name       |
+|:-----------|:--------|-------:|-------------:|--------:|:------------------|
+| Byd        | Seagull |   2024 |        95000 |   17690 | Amaya Motors      |
+| Byd        | E2      |   2021 |        41328 |   17990 | Califano          |
+| Byd        | Yuan    |   2025 |        81855 |   22900 | Shopping de Autos |
+| Byd        | E2      |   2024 |        27440 |   22990 | Motorlider        |
+| Byd        | Yuan    |   2025 |        32860 |   24500 | Car One           |
+| Dongfeng   | Mage    |   2026 |          nan |   24890 | Usados Fidocar    |
+| Omoda      | 5       |   2026 |        35038 |   25990 | Car One           |
+| Chery      | Eq7     |   2025 |        52000 |   27990 | Renato Conti      |
+| Lynk & Co  | Lynk    |   2026 |        11882 |   33900 | Grupo Fiancar     |
+| Bmw        | Ix3     |   2023 |        44332 |   43900 | Grupo Fiancar     |
+| Volkswagen | Id. 4   |   2024 |         2800 |   44900 | Renato Conti      |
+| Volvo      | C40     |   2022 |        35500 |   52990 | Amaya Motors      |
 
 ## 5. Modelo de precio (machine learning)
 Gradient boosting (`HistGradientBoostingRegressor`) sobre marca, modelo, combustible, caja, carrocería,
@@ -181,11 +189,11 @@ antigüedad y kilometraje, con objetivo `log(precio)`. Validación cruzada de 5 
 
 | Métrica | Valor |
 |---|---|
-| Error medio (todos los autos) | **17.8%** (USD 3,063) |
+| Error medio (todos los autos) | **18.2%** (USD 3,178) |
 | Error en autos con comparables — modelo | **12.0%** |
-| Error en autos con comparables — precio justo de Vidriera | 10.3% |
-| Autos que el método de comparables puede tasar | 50% |
-| Error del modelo en autos **sin** comparables | 24.6% |
+| Error en autos con comparables — precio justo de Vidriera | 10.1% |
+| Autos que el método de comparables puede tasar | 49% |
+| Error del modelo en autos **sin** comparables | 20.9% |
 
 El modelo **iguala** al método de comparables donde éste funciona y además **tasa el 100% del stock**,
 incluidos los modelos raros que no tienen suficientes autos parecidos.
@@ -196,29 +204,29 @@ incluidos los modelos raros que no tienen suficientes autos parecidos.
 
 |              |   importancia_pct |
 |:-------------|------------------:|
-| age          |              45.2 |
-| brand        |              27.7 |
-| model        |              10.7 |
-| fuel         |               6.8 |
-| mileage_km   |               6   |
-| transmission |               3   |
-| body_type    |               0.7 |
+| age          |              51.5 |
+| brand        |              23.4 |
+| model        |              12.2 |
+| fuel         |               5   |
+| mileage_km   |               4.6 |
+| transmission |               2.8 |
+| body_type    |               0.4 |
 
 **Candidatos a revisar**: autos del set de test publicados más por debajo de lo que espera el modelo
 (una señal para mirar de cerca, no una garantía: el aviso puede tener detalles que los datos no capturan).
 
-| brand      | model    |   year |   mileage_km |   price |   predicted |   discount_pct |
-|:-----------|:---------|-------:|-------------:|--------:|------------:|---------------:|
-| Ford       | Ka       |   2010 |       165741 |    6490 |       12226 |           46.9 |
-| Ford       | Ka       |   2021 |        67244 |   13490 |       23277 |           42   |
-| Jetour     | X70      |   2024 |        31000 |   19990 |       33699 |           40.7 |
-| Honda      | Fit      |   2004 |       175900 |    7200 |       10909 |           34   |
-| Chevrolet  | Spark    |   2014 |       153629 |    6990 |       10532 |           33.6 |
-| Volkswagen | Suran    |   2014 |       208555 |    8990 |       13482 |           33.3 |
-| Ford       | Ecosport |   2017 |       155007 |   10490 |       15389 |           31.8 |
-| Chevrolet  | Sail     |   2014 |       192523 |    6990 |        9983 |           30   |
-| Fiat       | Siena    |   2014 |       150000 |    5990 |        8259 |           27.5 |
-| Chevrolet  | Montana  |   2025 |        37930 |   16990 |       22491 |           24.5 |
+| brand      | model   |   year |   mileage_km |   price |   predicted |   discount_pct |
+|:-----------|:--------|-------:|-------------:|--------:|------------:|---------------:|
+| Honda      | Fit     |   2012 |       145665 |    7900 |       14390 |           45.1 |
+| Nissan     | Sentra  |   2010 |       240000 |    5990 |        9005 |           33.5 |
+| Volkswagen | Gol     |   2022 |        95169 |   12990 |       18871 |           31.2 |
+| Peugeot    | 2008    |   2017 |       141818 |    9900 |       14036 |           29.5 |
+| Volkswagen | Polo    |   2025 |        51400 |   19900 |       27799 |           28.4 |
+| Peugeot    | 301     |   2018 |       157000 |    9500 |       12895 |           26.3 |
+| Renault    | Duster  |   2017 |       172812 |    9490 |       12583 |           24.6 |
+| Chevrolet  | Captiva |   2011 |       190053 |    6990 |        9173 |           23.8 |
+| Renault    | Stepway |   2020 |       158192 |    9900 |       12950 |           23.6 |
+| Nissan     | Versa   |   2012 |       157000 |    8900 |       11497 |           22.6 |
 
 ## 6. Cómo pone precio cada automotora
 Negativo = más barata que autos comparables.
@@ -226,29 +234,29 @@ Negativo = más barata que autos comparables.
 
 | source_name                |   listings |   median_vs_fair_pct |   share_above_fair |
 |:---------------------------|-----------:|---------------------:|-------------------:|
-| Califano                   |         12 |               -10.8  |                0   |
-| Motorlider                 |         34 |                -9.95 |                5.9 |
-| Gonzalo Ruiz Automóviles   |         17 |                -9.4  |               17.6 |
-| Shopping de Autos          |         88 |                -7.45 |               10.2 |
-| Mariño Sport               |         26 |                -5.9  |               15.4 |
-| Grupo Fiancar              |         59 |                -4.7  |               15.3 |
-| Carper Usados              |        256 |                 0    |               32   |
-| Autoventas                 |         11 |                 0    |               18.2 |
-| Car One                    |         82 |                 0    |               30.5 |
-| Usados Fidocar             |         55 |                 0    |               32.7 |
-| Amaya Motors               |         22 |                 3.1  |               50   |
-| Drivers                    |         11 |                 4.8  |               45.5 |
-| Julio Automóviles          |         55 |                 8.5  |               54.5 |
-| Nicolás Tejera Automóviles |        110 |                11.25 |               66.4 |
+| Gonzalo Ruiz Automóviles   |         14 |                -9.25 |                7.1 |
+| Motorlider                 |         36 |                -8.85 |                5.6 |
+| Autoventas                 |         11 |                -7.3  |                9.1 |
+| Califano                   |         14 |                -7    |                7.1 |
+| Shopping de Autos          |         81 |                -6.7  |                9.9 |
+| Mariño Sport               |         20 |                -5    |               15   |
+| Grupo Fiancar              |         52 |                -2.6  |               17.3 |
+| Carper Usados              |        252 |                 0    |               31.7 |
+| Car One                    |         89 |                 0    |               21.3 |
+| Usados Fidocar             |         50 |                 0    |               34   |
+| Drivers                    |         13 |                 2.2  |               30.8 |
+| Julio Automóviles          |         53 |                 5.1  |               50.9 |
+| Amaya Motors               |         21 |                 5.2  |               52.4 |
+| Nicolás Tejera Automóviles |        113 |                10.2  |               63.7 |
 
 ## 7. ¿Los autos caros tardan más en venderse?
 | bucket    |   listings |   median_days |   share_with_price_cut |
 |:----------|-----------:|--------------:|-----------------------:|
-| <-10%     |        175 |            45 |                   29.7 |
-| -10 a -2% |        210 |            47 |                   25.2 |
-| ±2%       |        141 |            47 |                   27.7 |
-| +2 a +10% |        171 |            47 |                   18.1 |
-| >+10%     |        184 |            47 |                    6   |
+| <-10%     |        157 |            53 |                   31.2 |
+| -10 a -2% |        202 |            55 |                   23.8 |
+| ±2%       |        165 |            55 |                   29.7 |
+| +2 a +10% |        164 |            55 |                   18.3 |
+| >+10%     |        167 |            55 |                    8.4 |
 
 > Vidriera registra datos desde el 07/10/2026: esta tabla gana sentido
 > a medida que se acumulan semanas de historia (días publicados y rebajas de precio).
@@ -261,3 +269,4 @@ Stock, precio mediano y % de eléctricos e híbridos en cada foto semanal.
 | 2026-10-09 00:00:00 |       2605 |          12990 |              1 |            1 |
 | 2026-10-19 00:00:00 |       2514 |          12990 |              1 |            2 |
 | 2026-11-23 00:00:00 |       1751 |          12900 |              0 |            1 |
+| 2026-12-01 00:00:00 |       1734 |          12990 |              1 |            2 |
